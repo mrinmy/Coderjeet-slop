@@ -1,9 +1,9 @@
 """Sample module for testing."""
 
 
-def add(a: int, b: int) -> int:
-    """Return the sum of a and b."""
-    return a + b
+def add(a: int, x: int) -> int:
+    """Return the sum of a and x."""
+    return a + x
 
 
 def greet(name: str) -> str:
